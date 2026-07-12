@@ -1,0 +1,47 @@
+# Disaster Preparedness and Response System
+
+## Project Overview
+
+The Disaster Preparedness and Response System is a web-based application developed to educate users about disaster preparedness through interactive learning and emergency response simulations.
+
+The system provides awareness about different natural disasters such as floods, earthquakes, fires, and landslides. Users can participate in disaster-related games, learn safety measures, and improve their emergency response knowledge.
+
+## Features
+
+- User Registration and Login
+- Admin Dashboard
+- Student Dashboard
+- Disaster Awareness Game
+- Leaderboard
+- Emergency Preparedness Tips
+- Interactive Learning Modules
+- Disaster Videos
+- Rescue Team Information
+- Certificate Generation
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Local Storage
+- Vercel (Deployment)
+
+## Project Structure
+
+- HTML
+- CSS
+- JavaScript
+- Assets (Images, Audio, Videos)
+
+## Live Demo
+
+https://disaster-preparedness-and-response-eta.vercel.app
+
+## Author
+
+Vinothkumar C
+
+Department of Electronics and Communication Engineering
+
+VSB Engineering College
